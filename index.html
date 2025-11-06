@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PlainBitcoin — Beginner AI Tutor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>BitBuddy</h1>
+      <p class="tagline">A gentle AI tutor for Bitcoin beginners — explanations, safety tips, and short quizzes.</p>
+    </header>
+
+    <section class="controls" aria-label="Ask a question">
+      <label for="level">Explanation level</label>
+      <select id="level">
+        <option value="middle school">Middle school</option>
+        <option value="college" selected>College</option>
+        <option value="technical">Technical</option>
+      </select>
+
+      <label for="persona">Explain it like I'm a...</label>
+      <select id="persona">
+        <option value="">(no persona)</option>
+        <option value="nurse">nurse</option>
+        <option value="teacher">teacher</option>
+        <option value="barista">barista</option>
+        <option value="CS student">CS student</option>
+      </select>
+    </section>
+
+    <section class="chat" aria-live="polite" aria-label="Conversation">
+      <div id="log"></div>
+    </section>
+
+    <section class="input-row" aria-label="Message input">
+      <textarea id="input" rows="3" placeholder="Ask something like: What is a seed phrase? How do fees work?"></textarea>
+      <div class="buttons">
+        <button id="askBtn">Ask</button>
+        <button id="quizBtn">Quiz me</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </section>
+
+    <footer>
+      <small>
+        ⚠️ Educational only. No financial advice. Verify critical info via official docs.  
+        Built by Joan.
+      </small>
+    </footer>
+  </main>
+
+  <script>
+    // Replace with your Cloudflare Worker URL after deploying it (step 2)
+    window.API_BASE = "https://tight-wind-0e07.joanchan0214.workers.dev";
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
